@@ -6,6 +6,7 @@ export type createUserDTO = {
   name: string;
   email: string;
   password: string;
+  role: "user" | "admin"
 }
 
 export type safeUserDTO = {
@@ -17,3 +18,8 @@ export type userLoginDTO = {
   password: string;
 }
 
+export type userData = {
+  id: string;
+  email: string;
+  role: "user" | "admin";
+}
